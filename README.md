@@ -4,6 +4,10 @@
 
 An end-to-end data analytics project focused on analyzing Superstore sales, profit, customer segments, product categories, and regional performance.
 
+## Dashboard Preview
+
+![Superstore Sales Dashboard](Dashboard/Superstore_Dashboard.png)
+
 ## Tools & Technologies
 
 - Microsoft Excel – Data cleaning, formulas, Pivot Tables and KPI analysis
